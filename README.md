@@ -49,3 +49,7 @@ number of annulus sources.
 
 ## Citation
 Please cite Zhang & Wechsler (2026) and the Gaia DR4 papers listed there.
+
+## License
+These data products are released under the Creative Commons Attribution 4.0 International License (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/). They are derived from Gaia DR4 data of the European Space Agency.
